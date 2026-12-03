@@ -3,88 +3,109 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="How the SolBrief iPhone and Android apps handle your data: what stays on your phone, what our server stores, and your choices." />
+  <meta name="description" content="How the SolBrief iPhone and Android apps collect, use, keep and share personal data, and the choices you have." />
   <title>Privacy Policy · SolBrief</title>
   <style>
     body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: #FBF8F3; color: #14212B; max-width: 720px; margin: 0 auto; padding: 40px 24px; line-height: 1.6; }
     h1, h2 { font-family: Georgia, serif; }
     a { color: #1B6B93; font-weight: 600; }
-    table { border-collapse: collapse; width: 100%; }
-    th, td { text-align: left; padding: 6px 10px 6px 0; border-bottom: 1px solid #E2D9C8; vertical-align: top; }
+    li { margin-bottom: 6px; }
   </style>
 </head>
 <body>
   <main>
   <p><a href="../">&larr; Back to SolBrief</a></p>
   <h1>SolBrief Privacy Policy</h1>
-  <p><strong>Effective date:</strong> 3 December 2026 · <strong>Controller:</strong> Ratko Božović · <a href="mailto:solbrief@ratko.biz">solbrief@ratko.biz</a></p>
-  <p>SolBrief is an iPhone app and an Android app. It needs no account and no email address, and never sends your location. This page says what the app stores, what leaves your phone, and the two choices you control. Where something applies only from version 1.1 of the iPhone app, or only to one of the two apps, this page says so. On Android, where this page says "iPhone Settings", the two choices are in the app's own Settings screen, under "Your data".</p>
+  <p><strong>Last updated:</strong> 3 December 2026</p>
+  <p>This policy explains how SolBrief collects, uses, keeps and shares personal data when you use the SolBrief app for iPhone and Android and this website (together, the "Services"). SolBrief is made by Ratko Božović, an independent developer based in Spain ("we", "us"). <strong>In short:</strong> SolBrief has no accounts and shows no ads, your towns and reminders stay on your phone, and we never sell or rent your personal data for money.</p>
 
-  <h2>1. What stays on your phone</h2>
-  <p>Your home town, the towns you follow and your personal reminders are stored on your phone. From version 1.1 of the iPhone app, the app also keeps a copy of today's headlines, weather and warnings for your home town for the SolBrief widgets, in a folder on your iPhone that only the app and its widgets can read. The widgets never connect to the internet. The Android app keeps the same small copy for its home screen widget in the app's private storage, and deletes it with Delete my data.</p>
-  <p>On iPhone, scanning uses Apple's built-in barcode reader on the phone. On Android it uses Google's ML Kit on the phone; the camera picture is not kept or sent by SolBrief, and ML Kit sends Google technical diagnostics (device model, app version, a random installation ID, error and speed figures).</p>
-  <p><strong>Letter explainer</strong> (from version 1.3 of the iPhone app). When you scan or choose a photo or PDF of a letter, the app reads its text on your iPhone and does not keep the picture or the file. On Android it uses Google's ML Kit on the phone; ML Kit sends Google the same technical diagnostics described for scanning above. On iPhones with Apple Intelligence the explanation is also made on the iPhone and nothing is sent. On other iPhones and on Android the app first blanks out personal details it recognises (ID and tax numbers, bank account numbers, phone numbers, email and postal addresses, verification codes and names), shows you the blanked text, and sends it only if you agree. It goes to our server and on to Google's Gemini API to make the explanation, and is processed under Google's Gemini API terms. Our server does not store the text or the explanation and does not write them to its logs. The app does not save letters, text or explanations; it remembers only that you agreed and, without Pro, that you used your free explanation.</p>
-  <p>To show the notices and events for your towns, the app sends the towns you follow with each request for the day's edition. Our server uses them to answer that request and does not store them. Your towns are stored on our server only if you turn notifications on (section 3).</p>
+  <h2>Children</h2>
+  <p>The Services are not directed at children under 13, and we don't knowingly collect personal data from them. If you believe a child under 13 has given us personal data, contact us and we will delete it.</p>
 
-  <h2>2. No location tracking</h2>
-  <p>You pick your towns from a list. On Android the app does not ask for your location at all. On iPhone, if you tap <em>Use my location</em>, for example to see the cheapest fuel near you, your iPhone asks whether SolBrief may use your location while you use the app (you can allow only an approximate location). The app then works out on your iPhone which petrol stations and notices are near you. Your location is kept only in the app's memory while it is open: it is never sent to SolBrief or to anyone else, never saved and never part of usage statistics. You can turn it off at any time in iPhone Settings, Privacy &amp; Security, Location Services, SolBrief. From version 1.1, while Share usage statistics is on, Google Analytics works out your approximate location (the city) from your IP address, for statistics only (section 4).</p>
-
-  <h2>3. What our server stores</h2>
-  <table>
-    <tr><th scope="col">What</th><th scope="col">Why</th></tr>
-    <tr><td>A random app identifier created on first launch</td><td>To tell one copy of the app from another without asking for your name or email</td></tr>
-    <tr><td>Whether that identifier has SolBrief Pro, and until when. We check it with RevenueCat from time to time</td><td>To open paid stories and audio, and to end Pro when a subscription ends</td></tr>
-    <tr><td>If you turn notifications on: your phone's push notification token (Apple's on iPhone, Google Firebase Cloud Messaging's on Android), the towns you follow and your home town, your two notification choices (the 07:00 edition and orange or red warnings), your time zone, and a short log: how many notifications were sent to you today and the references of the last 60 sent (no text)</td><td>To send the notifications you asked for, at most two a day, and never the same warning twice</td></tr>
-    <tr><td>The Live Activity push-to-start token is stored with the push token for the same purpose (warnings), and erased by Delete my data.</td><td>To show home-town orange and red warnings on the iPhone Lock Screen and Dynamic Island, separately from the daily notification limit. References of warning activities already started stay until erasure to prevent repeats</td></tr>
-    <tr><td>For readers without Pro: which articles were open to you on the last few edition days (from version 1.1)</td><td>So your free articles stay the same all day. Deleted within three days</td></tr>
-    <tr><td>How many times your app asked for the edition in the current hour (from version 1.1)</td><td>To protect the service from abuse. Deleted after a day without requests</td></tr>
-    <tr><td>If you use the letter explainer's server step (from version 1.3 on iPhone, and on Android): how many explanations your app identifier has used (one in all without Pro, or this month's count with Pro). Separately, for each explanation, the AI model, the number of words processed (tokens) and the cost, with no app identifier and no letter text</td><td>To keep the free explanation to one and Pro to a fair 20 a month, and to know what the service costs</td></tr>
-    <tr><td>Reports you send with "Report a mistake", including any comment you type</td><td>To correct the story</td></tr>
-  </table>
-  <p>We do not ask for your name or email address, and we do not build a device fingerprint. Our providers' servers briefly log IP addresses for security and to keep the service running. We do not use them to identify you. While Share usage statistics is on, PostHog also keeps the IP address that arrives with each statistics event, together with those statistics, until you delete your data. The records above are linked to your random app identifier, not to a name or email. We also keep a daily total of how many times the welcome screen was shown and a first story was opened across the app, with no app identifier, device identifier or personal data attached.</p>
-
-  <h2>4. Two choices that are on unless you turn them off</h2>
-  <p>From the versions released after 3 December 2026, both are on from the first time you open SolBrief; the app does not ask about them first. If you turned either off in an earlier version, it stays off. Both are in iPhone Settings (Settings, Apps, SolBrief), or in the Android app's Settings screen under "Your data", and you can turn either off at any time.</p>
-  <p><strong>Share usage statistics.</strong> While this is on, the app sends usage statistics (for example which screens are opened, which stories you open, and whether you finish the day's edition, add a widget or open a notification) to PostHog on servers in the EU. From version 1.1 on iPhone, and from the first Android release, the same statistics and crash reports also go to Google Firebase (Google Analytics and Crashlytics), and RevenueCat sends your subscription events (for example trial start, purchase, cancellation, expiry) to Google Analytics. These statistics are linked to your random app identifier, not to a name or email. Firebase does not read your advertising identifier, and the app never gives Google permission to use this data for advertising. Google handles it under its own terms. Google Analytics works out your approximate location (the city) from your IP address. Google keeps statistics for up to 14 months and crash reports for up to 90 days. None of these usage statistics or crash reports is sent while this is off. One exception: if you start a trial or subscribe, RevenueCat sends your subscription events (for example trial start, purchase, renewal, cancellation, expiry, a billing problem) with the product, price and your random app identifier to PostHog, whether or not Share usage statistics is on, so we can see how trials and subscriptions work. Delete my data removes them from PostHog too. Turning Share usage statistics off stops sending and removes crash reports still waiting on your phone. It does not delete statistics Google already holds (section 7).</p>
-  <p><strong>Ad measurement.</strong> This is on from the first launch. On iPhone, right after the welcome screens, your iPhone shows Apple's own tracking permission prompt once. If you allow tracking on iPhone, or on Android unless you turn Ad measurement off, our measurement partner Singular records which advertisement led to your install, using your device's advertising identifier (the Google advertising ID on Android; if you reset or delete it in Android Settings, Privacy, Ads, Singular no longer receives it). Singular also receives what you do in the app (for example which stories you open or finish, and whether you start playing the audio), as events with no names or text, so we can measure which ads bring readers who stay. It also receives your subscription events (trial start, purchase and renewal) from RevenueCat, so we can measure which ads lead to subscriptions, and our random app identifier (the one shown in Settings), so its reports can be matched with our subscription and usage statistics. When you turn Ad measurement off or delete your data, the app clears that identifier on your phone, so Singular stops receiving it; this does not delete what Singular has already received (section 4). If you ask apps not to track on iPhone, or turn Ad measurement off on either phone, no advertising identifier is read and Singular works in a limited mode: it receives your install with the usual technical details (device model, system version, app version and IP address) and its own random device identifier, but not your advertising identifier. On Android it receives no usage events in this mode. On iPhone it also receives the names of seven steps (app opened, edition viewed, story read, edition finished, audio started, subscription screen viewed, purchase started), with no details, so that Apple's own privacy-preserving ad measurement (SKAdNetwork) can tell an advertiser, days later and without any device identifier, roughly how far readers from an ad got. Apple, not Singular, decides what that report contains. We pass Singular's own identifier to RevenueCat, so purchases can be matched to the advertisement that led to your install while ad measurement is on. There are no ads inside SolBrief.</p>
-
-  <h2>5. Companies that process data for us</h2>
-  <table>
-    <tr><th scope="col">Company</th><th scope="col">Role</th></tr>
-    <tr><td>Supabase (database in Frankfurt, EU)</td><td>Stores the records in section 3</td></tr>
-    <tr><td>Apple</td><td>iPhone payments, iPhone push notification delivery</td></tr>
-    <tr><td>Google Play and Firebase Cloud Messaging</td><td>Android payments (Google Play Billing) and Android push notification delivery. Google knows which Google account paid; we never see it, only the subscription status and the random app identifier</td></tr>
-    <tr><td>RevenueCat</td><td>Confirms subscription status from Apple or Google Play, linked to the random app identifier. If you allow ad measurement, it also sends your subscription events (trial start, purchase, renewal) to Singular. It sends them to PostHog for every subscriber (section 4). From version 1.1, while Share usage statistics is on, it also sends them to Google Analytics</td></tr>
-    <tr><td>Google Gemini API</td><td>From version 1.3 on iPhone, and on Android, only if you send a letter for explanation: receives the blanked text of that letter to write the explanation</td></tr>
-    <tr><td>Google Firebase App Check</td><td>Confirms that requests come from a genuine copy of the app (Apple App Attest on iPhone, Google Play Integrity on Android, which tells us whether the app and phone pass Google's integrity checks)</td></tr>
-    <tr><td>Google Firebase (Google Analytics, Crashlytics)</td><td>From version 1.1 on iPhone and on Android: usage statistics, approximate location (city) and crash reports, while Share usage statistics is on</td></tr>
-    <tr><td>PostHog (EU)</td><td>Usage statistics, while Share usage statistics is on</td></tr>
-    <tr><td>Singular</td><td>Install and its own random device identifier for every reader (on iPhone also the names of seven steps for Apple's SKAdNetwork, with no details); usage events, advertising identifier and the random app identifier while Ad measurement is on (on iPhone, only if you allow tracking in Apple's prompt)</td></tr>
-  </table>
-  <p>Some of these companies are based outside the EU. Where data leaves the EU it is covered by the European Commission's standard contractual clauses or an adequacy decision.</p>
-
-  <h2>6. Why we may use your data (legal basis)</h2>
+  <h2>The data we collect</h2>
   <ul>
-    <li><strong>Running the service you asked for:</strong> the random app identifier, your subscription status, the towns sent with each edition request, your free articles of the day, and notifications if you turn them on.</li>
-    <li><strong>Legitimate interest:</strong> protecting the service from abuse (Firebase App Check, including Play Integrity, and the hourly request count), handling the mistake reports you send, and understanding how the app is used and which of our ads bring readers (usage statistics, crash reports and ad measurement). You can object to the last at any time by turning Share usage statistics or Ad measurement off in iPhone Settings (Settings, Apps, SolBrief) or in the Android app's Settings.</li>
-    <li><strong>Apple's permission on iPhone:</strong> your advertising identifier is read only if you allow tracking in Apple's prompt.</li>
+    <li><strong>Device information:</strong> device model, operating system and version, app version, language, time zone, IP address, and identifiers for your device and app install (a random app ID created by the app, a notification token if you turn notifications on, and, where allowed, your phone's advertising ID).</li>
+    <li><strong>Usage and diagnostic data:</strong> how you use the app (for example screens opened, stories read and features used), error and crash reports, and performance information.</li>
+    <li><strong>Approximate location:</strong> country, region or city, derived from your IP address.</li>
+    <li><strong>Advertising data:</strong> which ad led you to install the app, and related events such as trials and purchases.</li>
+    <li><strong>Purchase data:</strong> your SolBrief Pro purchase and subscription history from the App Store or Google Play. We never see your payment details.</li>
+    <li><strong>Information you send us:</strong> the towns you follow and your notification choices, mistake reports and any comment you add, the text of a letter you choose to send for explanation, and your email address and anything you write when you contact us.</li>
+  </ul>
+  <p>We don't collect your name, phone number, contacts or precise location, and there are no accounts.</p>
+
+  <h2>What stays on your phone</h2>
+  <p>Your home town, the towns you follow and your reminders are stored in the app on your phone. The app sends the towns you follow with each request for the day's edition, and our server keeps them only if you turn notifications on. The copy of today's edition used by the widgets stays on your phone.</p>
+  <p>If you tap "Use my location", your position is used on your phone to find what is near you, and is never sent to us or anyone else. Photos, scans and documents you open in the app are read on your phone and are not uploaded. Only the text of a letter, with personal details it recognises blanked out, leaves your phone, and only when you choose to send it for an explanation (unless your iPhone can explain it on the device).</p>
+
+  <h2>How we collect it</h2>
+  <ul>
+    <li>From you, when you turn on notifications, report a mistake, send a letter for explanation or email us.</li>
+    <li>Automatically, through software development kits (SDKs) from our service providers built into the app. The app and these SDKs store identifiers on your device and read them, and send usage and device data to the providers.</li>
+    <li>From app stores, subscription and advertising measurement partners, who tell us about purchases and which of our ads led to an install.</li>
+  </ul>
+  <p>Some third parties, such as analytics companies and advertising networks, may collect information about your device and activity through the app, and may combine it with information from other apps and websites to provide or measure interest-based advertising. Your choices about this are described below.</p>
+
+  <h2>How we use it</h2>
+  <ul>
+    <li>To provide, maintain and fix the Services, including the edition for your towns, notifications and letter explanations.</li>
+    <li>To understand how the app is used and improve it.</li>
+    <li>To measure and improve our own advertising.</li>
+    <li>To manage SolBrief Pro subscriptions.</li>
+    <li>To protect the Services from abuse and check that requests come from a genuine copy of the app.</li>
+    <li>To answer you when you contact us or report a mistake.</li>
+    <li>To comply with the law and protect our rights.</li>
   </ul>
 
-  <h2 id="delete-account">7. How long we keep it</h2>
-  <p>We keep the records in section 3 until you delete them, except where the table gives a shorter time. Your notification record is also deleted when Apple tells us the push token is no longer valid.</p>
-  <p><strong>Delete my data (how to ask for your data to be deleted).</strong> SolBrief has no account to close: the app uses a random identifier. In Settings you can delete your data at any time. This deletes your random app identifier and every record in section 3 linked to it, straight away and for good, together with your statistics at PostHog, the push notification record and the widgets' copy on your phone. Anything that still arrives for the old identifier afterwards (for example a subscription update from Apple) is deleted the same night. The app then starts again with a new random identifier. Delete my data does not erase statistics and crash reports Google already holds: Google deletes them when its retention time ends (section 4). It also does not erase what Singular has already received (section 4); Singular keeps it under its own retention rules. You can also ask without opening the app by email to solbrief@ratko.biz with the app identifier shown in Settings (section 8); we delete the records linked to it and confirm by email. If you have SolBrief Pro, deleting your data does not cancel the subscription: manage or cancel it in your iPhone's Settings under your Apple Account, Subscriptions, or on Android in Google Play, Payments and subscriptions, Subscriptions. Tap "Restore purchases" in SolBrief to use Pro again with the new identifier.</p>
-  <p>Our database backups are kept for a short time to recover from failures. Data you deleted is never brought back from a backup into the live service.</p>
-  <p>Apple and RevenueCat keep their own records of purchases, which they need for billing and the law, under their own privacy policies.</p>
+  <h2>Who we share it with</h2>
+  <ul>
+    <li>Service providers that help us run the Services, bound by contract to use the data only for us (listed below).</li>
+    <li>Advertising and measurement partners, which may use it under their own privacy policies.</li>
+    <li>Authorities, when the law requires it.</li>
+    <li>A buyer or successor, if the app or its business is sold or transferred.</li>
+  </ul>
+  <p>We don't sell or rent your personal data for money.</p>
 
-  <h2>8. Your rights</h2>
-  <p>Under the GDPR you can ask to see, correct, delete, receive or restrict the use of the data linked to your app identifier, and you can object to its use. You can also complain to the Spanish data protection authority (AEPD, <a href="https://www.aepd.es">aepd.es</a>).</p>
-  <p>You can delete your data yourself in Settings (section 7). To use your other rights, write to <a href="mailto:solbrief@ratko.biz">solbrief@ratko.biz</a>. Because we do not know who you are, we need your app identifier to find your records. The app shows it in Settings. Without it we cannot tell which records are yours.</p>
+  <h2>Your choices</h2>
+  <ul>
+    <li><strong>In the app:</strong> turn off Share usage statistics to stop the app sending usage data and crash reports, and Ad measurement to stop it sending your advertising ID and app activity for ad measurement. On iPhone both are in Settings › Apps › SolBrief; on Android, in the app's Settings › Your data.</li>
+    <li><strong>On iPhone:</strong> the advertising ID is used only if you tap Allow on Apple's tracking question. You can change this in Settings › Privacy &amp; Security › Tracking.</li>
+    <li><strong>On Android:</strong> delete or reset your advertising ID in your phone's settings (Privacy › Ads).</li>
+    <li><strong>Notifications and location:</strong> turn notifications off in the app or your phone's settings; turn location off in your phone's settings.</li>
+    <li id="delete-account"><strong>Delete my data:</strong> SolBrief has no account to close. In the app's Settings, Delete my data erases your random app ID and the data we hold linked to it, and the app starts again with a new ID. You can also email <a href="mailto:solbrief@ratko.biz">solbrief@ratko.biz</a> with the app ID shown in Settings. Deleting your data does not cancel a subscription: manage it in the App Store or Google Play.</li>
+  </ul>
 
-  <h2>9. Children</h2>
-  <p>SolBrief is not directed at children, and we do not knowingly collect data from children.</p>
+  <h2>Your rights</h2>
+  <p>Depending on where you live, you may have the right to access, correct, delete or receive a copy of your personal data, and to opt out of its use for targeted advertising. To use these rights, email <a href="mailto:solbrief@ratko.biz">solbrief@ratko.biz</a> with the subject "Privacy request" and the app ID shown in the app's Settings. We have no accounts, so this ID is how we find your data.</p>
 
-  <h2>10. Changes to this policy</h2>
-  <p>We may update this policy. The effective date at the top shows when it last changed.</p>
+  <h2>How we protect your data</h2>
+  <p>We use reasonable technical and organisational measures to protect personal data, and all data is sent over encrypted connections. No system is completely secure, so we can't guarantee absolute security.</p>
+
+  <h2>How long we keep it</h2>
+  <p>We keep personal data only as long as needed for the purposes in this policy, or as the law requires (for example, tax records for purchases). After that it is deleted or made anonymous.</p>
+
+  <h2>EU, EEA, UK and Swiss residents</h2>
+  <p><strong>Controller.</strong> Ratko Božović, Spain, <a href="mailto:solbrief@ratko.biz">solbrief@ratko.biz</a>, is the controller of your personal data.</p>
+  <p><strong>Legal basis.</strong> We process personal data to perform our contract with you (providing the features you use, such as notifications and letter explanations, and SolBrief Pro subscriptions), to meet legal obligations (tax records), and for our legitimate interests in running, protecting, improving and fixing the Services, measuring our own advertising, and answering you. You can object to processing based on legitimate interest at any time, for example by turning off Share usage statistics or Ad measurement in the app's settings. On iPhone, the advertising ID is used only after you tap Allow on Apple's tracking question.</p>
+  <p><strong>Your rights.</strong> You have the right to access, rectify and erase your personal data, to restrict or object to its processing, and to data portability. Email <a href="mailto:solbrief@ratko.biz">solbrief@ratko.biz</a> to use them. You can also complain to a data protection authority: in Spain, the Agencia Española de Protección de Datos (<a href="https://www.aepd.es">aepd.es</a>), or the one where you live.</p>
+  <p><strong>Service providers.</strong> We use these providers to run the Services:</p>
+  <ul>
+    <li>Supabase, Inc. (United States; our data is stored in the EU): server hosting and database. <a href="https://supabase.com/privacy">Privacy policy</a></li>
+    <li>Google LLC (United States): analytics, crash reporting, app integrity checks, Android notifications and payments, on-device text and barcode reading, letter explanations and email. <a href="https://policies.google.com/privacy">Privacy policy</a></li>
+    <li>PostHog, Inc. (United States; EU servers): analytics. <a href="https://posthog.com/privacy">Privacy policy</a></li>
+    <li>Singular Labs, Inc. (United States): advertising measurement. <a href="https://www.singular.net/privacy-policy/">Privacy policy</a></li>
+    <li>RevenueCat, Inc. (United States): subscription management. <a href="https://www.revenuecat.com/privacy/">Privacy policy</a></li>
+    <li>Apple Inc. (United States): app distribution, in-app purchases, iPhone notifications and app integrity checks. <a href="https://www.apple.com/legal/privacy/">Privacy policy</a></li>
+    <li>Cloudflare, Inc. (United States): email forwarding. <a href="https://www.cloudflare.com/privacypolicy/">Privacy policy</a></li>
+    <li>GitHub, Inc. (United States): website hosting. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Privacy statement</a></li>
+  </ul>
+  <p>Our advertising partners, Apple and Meta, receive advertising measurement data as independent controllers under their own privacy policies.</p>
+  <p><strong>International transfers.</strong> Some providers are outside the EEA and the UK. Transfers rely on the EU–US Data Privacy Framework or the European Commission's standard contractual clauses.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>We may update this policy. The date at the top shows when it last changed, and we will mention significant changes in the app's update notes.</p>
+
+  <h2>Contact</h2>
+  <p>Questions or requests about your privacy: <a href="mailto:solbrief@ratko.biz">solbrief@ratko.biz</a></p>
   </main>
 </body>
 </html>
