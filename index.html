@@ -3,8 +3,11 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="SolBrief is an English morning edition for the Costa del Sol on iPhone and Android: local stories, a three-minute audio edition, live notices and events." />
-  <title>SolBrief · Costa del Sol morning edition</title>
+  <meta name="description" content="Life on the Costa del Sol, sorted. SolBrief brings you the local news in English every morning, to read or hear, plus help with Spanish letters, deadlines and your days in Spain. For iPhone and Android." />
+  <meta property="og:title" content="SolBrief · Life on the Costa del Sol, sorted" />
+  <meta property="og:description" content="Local news in English every morning, plus help with your Spanish letters, deadlines and days in Spain." />
+  <meta property="og:image" content="https://ratkob.github.io/solbrief-site/img/costa-del-sol-sorted.jpg" />
+  <title>SolBrief · Life on the Costa del Sol, sorted</title>
   <style>
     :root {
       --bg: #FBF8F3;
@@ -15,6 +18,7 @@
       --sea: #1B6B93;
       --border: #E2D9C8;
     }
+    * { box-sizing: border-box; }
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -22,33 +26,168 @@
       color: var(--ink);
       line-height: 1.6;
     }
-    main { max-width: 760px; margin: 0 auto; padding: 48px 24px; }
+    main { max-width: 960px; margin: 0 auto; padding: 48px 24px 32px; }
+    h1, h2, h3 { font-family: Georgia, serif; line-height: 1.2; }
+    h1 { font-size: 44px; margin: 8px 0 16px; }
+    h2 { font-size: 30px; margin: 0 0 8px; }
+    h3 { font-size: 19px; margin: 0 0 4px; }
+    p { margin: 0 0 12px; }
+    a { color: var(--sea); }
+    img { display: block; }
     .kicker { color: var(--terracotta); font-weight: 700; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; }
-    h1 { font-family: Georgia, serif; font-size: 38px; line-height: 1.15; margin: 8px 0 16px; }
-    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 24px; margin: 24px 0; }
-    .get { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0; }
-    .get a { background: var(--ink); color: #fff; font-weight: 700; padding: 12px 20px; border-radius: 10px; text-decoration: none; }
-    nav a { color: var(--sea); font-weight: 700; margin-right: 20px; text-decoration: underline; }
+    .lead { font-size: 19px; color: var(--muted); max-width: 34em; }
+
+    .hero { display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; align-items: center; }
+    .hero img { width: 100%; max-width: 300px; height: auto; justify-self: center; }
+    .get { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin: 24px 0 8px; }
+    .button { background: var(--ink); color: #fff; font-weight: 700; padding: 14px 22px; border-radius: 10px; text-decoration: none; }
+    .button:hover { background: #22343F; }
+    .small { font-size: 14px; color: var(--muted); }
+
+    section { margin-top: 72px; }
+    .intro { max-width: 40em; margin-bottom: 24px; color: var(--muted); }
+    .shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 32px 0 16px; }
+    .shots.three { grid-template-columns: repeat(3, 1fr); max-width: 720px; }
+    .shots img { width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--border); background: var(--surface); }
+
+    .features { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px 32px; margin: 8px 0 0; padding: 0; list-style: none; }
+    .features li { padding-left: 16px; border-left: 3px solid var(--terracotta); }
+    .features p { color: var(--muted); margin: 0; }
+
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 24px; }
+    .two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .card ul { margin: 8px 0 0; padding-left: 20px; }
+    .card li { margin-bottom: 6px; }
+    .note { font-size: 15px; color: var(--muted); margin-top: 16px; }
+
+    footer { max-width: 960px; margin: 72px auto 0; padding: 24px 24px 48px; border-top: 1px solid var(--border); }
+    footer nav a { color: var(--sea); font-weight: 700; margin-right: 20px; }
+
+    @media (max-width: 760px) {
+      h1 { font-size: 34px; }
+      h2 { font-size: 26px; }
+      .hero { grid-template-columns: 1fr; gap: 24px; }
+      .hero img { max-width: 240px; }
+      .shots, .shots.three { grid-template-columns: repeat(2, 1fr); }
+      .features, .two { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
   <main>
-    <div class="kicker">Costa del Sol · iPhone and Android</div>
-    <h1>SolBrief: what changed in your town today, to read or hear in three minutes</h1>
-    <p>An English morning edition for the Costa del Sol: two or three big local stories and a round of briefs, the same edition as three minutes of audio, live local notices, and what is on in the next two weeks.</p>
-    <p>Every story links to its official and local press sources.</p>
-    <div class="get">
-      <a href="https://ratko.sng.link/Dalp0/brv1?_smtype=3">Get SolBrief for iPhone or Android</a>
+    <div class="hero">
+      <div>
+        <div class="kicker">Costa del Sol · iPhone and Android</div>
+        <h1>Life on the Costa del Sol, sorted.</h1>
+        <p class="lead">Today's local news in English every morning, to read or hear in three minutes. Plus help with your Spanish letters, deadlines and days in Spain, all in one app.</p>
+        <div class="get">
+          <a class="button" href="https://ratko.sng.link/Dalp0/brv1?_smtype=3">Get SolBrief for iPhone or Android</a>
+          <span class="small">Free to download. No account needed.</span>
+        </div>
+      </div>
+      <img src="img/costa-del-sol-sorted.jpg" width="600" height="1303" alt="SolBrief on an iPhone: today's edition for your town" />
     </div>
-    <div class="card">
-      <h2>Towns covered</h2>
-      <p>Málaga, Rincón de la Victoria, Marbella, Fuengirola, Nerja, Mijas, Vélez-Málaga, Estepona, Benalmádena and Torremolinos.</p>
+
+    <section id="every-morning">
+      <div class="kicker">Every morning</div>
+      <h2>What changed in your town today</h2>
+      <p class="intro">A fresh edition for your town every morning, at the time you choose: 06:30, 07:00, 07:30 or 08:00.</p>
+      <ul class="features">
+        <li><h3>Today's edition</h3><p>The big local stories, each with why it matters and what to do, then a round of briefs.</p></li>
+        <li><h3>The audio edition</h3><p>The same news in about three minutes, with chapters, for the car or the morning walk.</p></li>
+        <li><h3>Notices</h3><p>Weather warnings, road closures and council notices, nearest first. Warnings have their own notification switch.</p></li>
+        <li><h3>What's on</h3><p>Markets, concerts and fiestas in the next two weeks. Send an event to a friend on WhatsApp.</p></li>
+        <li><h3>Weather and sea</h3><p>When to swim, hike or paddle, hour by hour, plus fuel prices nearby.</p></li>
+        <li><h3>Back after a break?</h3><p>A short catch-up shows what you missed while you were away.</p></li>
+      </ul>
+      <div class="shots three">
+        <img src="img/news-read-aloud.jpg" width="600" height="1303" loading="lazy" alt="The audio edition playing, with chapters" />
+        <img src="img/whats-on-near-you.jpg" width="600" height="1303" loading="lazy" alt="What's on: events near you in the next two weeks" />
+        <img src="img/swim-hike-paddle.jpg" width="600" height="1303" loading="lazy" alt="Weather and sea conditions hour by hour" />
+      </div>
+    </section>
+
+    <section id="essentials">
+      <div class="kicker">Essentials</div>
+      <h2>The Spanish paperwork, made clearer</h2>
+      <p class="intro">Open the Local tab and choose Essentials. Your answers, dates, trips and bills stay on your phone.</p>
+      <ul class="features">
+        <li><h3>Letter explainer</h3><p>Take a photo of a Spanish letter. Personal details are blanked on your phone first, then you see what it is, how much to pay and by when. Your first explanation is free.</p></li>
+        <li><h3>Letter guide</h3><p>Ten common official letters, explained in plain English.</p></li>
+        <li><h3>My deadlines</h3><p>Answer four questions to see the dates that apply to you, such as tax forms and local taxes, add your own, and get reminders.</p></li>
+        <li><h3>Stay tracker</h3><p>Count your days in Spain and in the Schengen area, with a reminder before your last day. Scan a boarding pass to add a trip.</p></li>
+        <li><h3>Bills and contracts</h3><p>What you pay and when each one renews.</p></li>
+        <li><h3>Useful numbers</h3><p>Emergencies, your town hall, the hospital and help lines.</p></li>
+      </ul>
+      <div class="shots">
+        <img src="img/read-spanish-letters.jpg" width="600" height="1303" loading="lazy" alt="Letter explainer: a Spanish letter explained in English" />
+        <img src="img/spanish-dates-one-list.jpg" width="600" height="1303" loading="lazy" alt="My deadlines: your Spanish dates in one list" />
+        <img src="img/know-your-90-days.jpg" width="600" height="1303" loading="lazy" alt="Stay tracker: your days in Spain and the Schengen area" />
+        <img src="img/useful-stuff-one-place.jpg" width="600" height="1303" loading="lazy" alt="Useful numbers and bills in one place" />
+      </div>
+      <p class="note">Essentials gives general information, not legal or tax advice. When something is unclear, ask the sender of the letter or a gestor.</p>
+    </section>
+
+    <section id="at-hand">
+      <div class="kicker">Always at hand</div>
+      <h2>SolBrief outside the app</h2>
+      <ul class="features">
+        <li><h3>Home screen widgets</h3><p>Weather, sea and warnings for your town with a story from today's edition, or your next deadlines and stay count. On iPhone and Android.</p></li>
+        <li><h3>Share the edition</h3><p>Send today's edition or an event to a friend on WhatsApp.</p></li>
+        <li><h3>Siri and Shortcuts</h3><p>On iPhone, say "Play today's SolBrief", or ask for town warnings and weekend events.</p></li>
+        <li><h3>Warnings on the Lock Screen</h3><p>On iPhone, a Live Activity follows orange and red weather warnings in your home town. SolBrief works on iPad too.</p></li>
+      </ul>
+    </section>
+
+    <section id="plans">
+      <div class="two">
+        <div class="card">
+          <h2>Free</h2>
+          <ul>
+            <li>Four articles in full every day</li>
+            <li>The audio edition on Monday and Wednesday</li>
+            <li>Safety notices</li>
+            <li>Events for the next few days in your home town</li>
+            <li>A first look at each Essentials tool</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h2>SolBrief Pro</h2>
+          <ul>
+            <li>Every story in full</li>
+            <li>The audio edition every day</li>
+            <li>Events for 14 days in up to five towns</li>
+            <li>All of Essentials</li>
+          </ul>
+          <p class="note">Monthly or yearly. The price and any free trial are shown in the App Store or Google Play before you buy.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="towns">
+      <div class="two">
+        <div class="card">
+          <h2>Towns covered</h2>
+          <p>Málaga, Rincón de la Victoria, Marbella, Fuengirola, Nerja, Mijas, Vélez-Málaga, Estepona, Benalmádena and Torremolinos.</p>
+        </div>
+        <div class="card">
+          <h2>Where the news comes from</h2>
+          <p>Every story links to its official and local press sources, and you can report a mistake from any story. Stories are written with automated tools from public sources, and each one says so.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="get" style="margin-top: 56px;">
+      <a class="button" href="https://ratko.sng.link/Dalp0/brv1?_smtype=3">Get SolBrief for iPhone or Android</a>
     </div>
+  </main>
+  <footer>
     <nav>
       <a href="./support/">Support</a>
       <a href="./privacy/">Privacy Policy</a>
       <a href="./terms/">Terms of Use</a>
+      <a href="mailto:solbrief@ratko.biz">Contact</a>
     </nav>
-  </main>
+  </footer>
 </body>
 </html>
