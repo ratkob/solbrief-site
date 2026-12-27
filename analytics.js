@@ -21,6 +21,7 @@
     more: "Learn more", yes: "Accept", no: "Reject", page: "/cookies/",
     isYes: "Right now: accepted.", isNo: "Right now: rejected.", isOpen: "You haven't chosen yet. No cookies are used."
   };
+  var PREFIX = "app"; // our cookies are app_ga and app_ga_<id>: ratko.biz has its own _ga, which browsers also show to this address
   var started = false;
   var banner = null;
 
@@ -43,14 +44,17 @@
     window.gtag = gtag;
     gtag("consent", "default", { analytics_storage: "denied", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
     gtag("consent", "update", { analytics_storage: "granted" });
-    gtag("js", new Date());
-    gtag("config", id, {
+    // "set", not the settings of "config": Google's tag starts by itself and ignores those (seen 27 Dec 2026).
+    gtag("set", {
+      cookie_prefix: PREFIX,
       cookie_domain: location.hostname, // not shared with ratko.biz and the other apps' sites
       cookie_expires: MONTHS_13,
       cookie_update: false,
       allow_google_signals: false,
       allow_ad_personalization_signals: false
     });
+    gtag("js", new Date());
+    gtag("config", id);
     var script = document.createElement("script");
     script.async = true;
     script.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id);
@@ -61,7 +65,7 @@
     window["ga-disable-" + id] = true;
     document.cookie.split(";").forEach(function (part) {
       var name = part.split("=")[0].trim();
-      if (name === "_ga" || name === "_ga_" + id.slice(2)) {
+      if (name === PREFIX + "_ga" || name === PREFIX + "_ga_" + id.slice(2)) {
         document.cookie = name + "=; Max-Age=0; path=/; domain=" + location.hostname;
         document.cookie = name + "=; Max-Age=0; path=/";
       }
