@@ -1,0 +1,381 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SolBrief//2027 on the Costa del Sol//EN
+X-WR-CALNAME:2027 on the Costa del Sol
+BEGIN:VEVENT
+SUMMARY:Day off: New Year's Day
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+DTSTAMP:20270101T120000Z
+UID:2027-01@solbrief.ratko.biz
+DESCRIPTION:Most shops and offices are closed. Dates can change: https://s
+ olbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Good to know: Three Kings parades
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+DTSTAMP:20270101T120000Z
+UID:2027-02@solbrief.ratko.biz
+DESCRIPTION:In the evening. In Málaga from 18:00. Other towns set their o
+ wn time. Dates can change: https://solbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Day off: Three Kings
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+DTSTAMP:20270101T120000Z
+UID:2027-03@solbrief.ratko.biz
+DESCRIPTION:Dates can change: https://solbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:School: Back to school
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+DTSTAMP:20270101T120000Z
+UID:2027-04@solbrief.ratko.biz
+DESCRIPTION:Dates can change: https://solbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Do it: Last day to sign up to vote: British\, Norwegian and 11 oth
+ er nationalities
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+DTSTAMP:20270101T120000Z
+UID:2027-05@solbrief.ratko.biz
+DESCRIPTION:For the town elections on 23 May. The others are Bolivia\, Cap
+ e Verde\, Chile\, Colombia\, Ecuador\, Iceland\, New Zealand\, Paraguay\, 
+ Peru\, South Korea\, and Trinidad and Tobago. Your town hall can sign you 
+ up\, and the free help line is 900 343 232. Dates can change: https://so
+ lbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:School: No school in Málaga province
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270227
+DTSTAMP:20270101T120000Z
+UID:2027-06@solbrief.ratko.biz
+DESCRIPTION:The mid-term break. Dates can change: https://solbrief.ratko.b
+ iz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Day off: Andalucía Day
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+DTSTAMP:20270101T120000Z
+UID:2027-07@solbrief.ratko.biz
+DESCRIPTION:Moved from Sunday 28 February. Dates can change: https://solbr
+ ief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:School: Holy Week\, no school
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270329
+DTSTAMP:20270101T120000Z
+UID:2027-08@solbrief.ratko.biz
+DESCRIPTION:Some schools also close on Monday 29 March or Monday 3 May\, d
+ epending on the town. Ask yours. Dates can change: https://solbrief.ratko.
+ biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Day off: Maundy Thursday and Good Friday
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270327
+DTSTAMP:20270101T120000Z
+UID:2027-09@solbrief.ratko.biz
+DESCRIPTION:Dates can change: https://solbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Good to know: Clocks go forward one hour
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+DTSTAMP:20270101T120000Z
+UID:2027-10@solbrief.ratko.biz
+DESCRIPTION:At 02:00 it becomes 03:00. Dates can change: https://solbrief.
+ ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Do it: Last day for Modelo 720 (assets abroad)
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+DTSTAMP:20270101T120000Z
+UID:2027-11@solbrief.ratko.biz
+DESCRIPTION:The form for people who must declare what they own outside Spa
+ in. Dates can change: https://solbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Do it: Income tax season opens online
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+DTSTAMP:20270101T120000Z
+UID:2027-12@solbrief.ratko.biz
+DESCRIPTION:For your 2026 income (Renta 2026). Dates can change: https://s
+ olbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Good to know: Most unused UK pensions start to count for UK inheri
+ tance tax
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+DTSTAMP:20270101T120000Z
+UID:2027-13@solbrief.ratko.biz
+DESCRIPTION:For deaths on or after this day. Dates can change: https://sol
+ brief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Day off: Labour Day
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+DTSTAMP:20270101T120000Z
+UID:2027-14@solbrief.ratko.biz
+DESCRIPTION:Dates can change: https://solbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Do it: Income tax help by phone opens
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+DTSTAMP:20270101T120000Z
+UID:2027-15@solbrief.ratko.biz
+DESCRIPTION:Book from 29 April on the tax agency website. Dates can change
+ : https://solbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Town holiday: Estepona
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+DTSTAMP:20270101T120000Z
+UID:2027-16@solbrief.ratko.biz
+DESCRIPTION:Dates can change: https://solbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Do it: Town elections
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+DTSTAMP:20270101T120000Z
+UID:2027-17@solbrief.ratko.biz
+DESCRIPTION:Vote for your town council. Dates can change: https://solbrief
+ .ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Do it: Income tax help in person opens
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+DTSTAMP:20270101T120000Z
+UID:2027-18@solbrief.ratko.biz
+DESCRIPTION:Book from 27 May on the tax agency website. Dates can change: 
+ https://solbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Town holiday: Marbella
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+DTSTAMP:20270101T120000Z
+UID:2027-19@solbrief.ratko.biz
+DESCRIPTION:Dates can change: https://solbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Town holiday: Benalmádena and Nerja
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+DTSTAMP:20270101T120000Z
+UID:2027-20@solbrief.ratko.biz
+DESCRIPTION:Dates can change: https://solbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:School: Last day of school
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+DTSTAMP:20270101T120000Z
+UID:2027-21@solbrief.ratko.biz
+DESCRIPTION:A town holiday in Benalmádena and Nerja\, so no class there t
+ hat day. Dates can change: https://solbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Do it: Income tax: last day if you owe money and pay by direct deb
+ it
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+DTSTAMP:20270101T120000Z
+UID:2027-22@solbrief.ratko.biz
+DESCRIPTION:Dates can change: https://solbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Do it: Last day for income tax
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+DTSTAMP:20270101T120000Z
+UID:2027-23@solbrief.ratko.biz
+DESCRIPTION:For your 2026 income (Renta 2026). Dates can change: https://s
+ olbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Town holiday: Benalmádena\, Estepona\, Fuengirola\, Nerja\, Rinc
+ ón de la Victoria and Torremolinos
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+DTSTAMP:20270101T120000Z
+UID:2027-24@solbrief.ratko.biz
+DESCRIPTION:Dates can change: https://solbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Town holiday: Vélez-Málaga
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+DTSTAMP:20270101T120000Z
+UID:2027-25@solbrief.ratko.biz
+DESCRIPTION:Dates can change: https://solbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Day off: Assumption
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+DTSTAMP:20270101T120000Z
+UID:2027-26@solbrief.ratko.biz
+DESCRIPTION:Moved from Sunday 15 August. Dates can change: https://solbrie
+ f.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Town holiday: Málaga
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+DTSTAMP:20270101T120000Z
+UID:2027-27@solbrief.ratko.biz
+DESCRIPTION:Dates can change: https://solbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Town holiday: Málaga and Mijas
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+DTSTAMP:20270101T120000Z
+UID:2027-28@solbrief.ratko.biz
+DESCRIPTION:Dates can change: https://solbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Town holiday: Torremolinos
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+DTSTAMP:20270101T120000Z
+UID:2027-29@solbrief.ratko.biz
+DESCRIPTION:Dates can change: https://solbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Town holiday: Vélez-Málaga
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+DTSTAMP:20270101T120000Z
+UID:2027-30@solbrief.ratko.biz
+DESCRIPTION:Dates can change: https://solbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Town holiday: Fuengirola and Rincón de la Victoria
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+DTSTAMP:20270101T120000Z
+UID:2027-31@solbrief.ratko.biz
+DESCRIPTION:Dates can change: https://solbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Day off: National Day
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+DTSTAMP:20270101T120000Z
+UID:2027-32@solbrief.ratko.biz
+DESCRIPTION:Dates can change: https://solbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Town holiday: Mijas
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+DTSTAMP:20270101T120000Z
+UID:2027-33@solbrief.ratko.biz
+DESCRIPTION:Dates can change: https://solbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Town holiday: Marbella
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+DTSTAMP:20270101T120000Z
+UID:2027-34@solbrief.ratko.biz
+DESCRIPTION:Dates can change: https://solbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Good to know: Clocks go back one hour
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+DTSTAMP:20270101T120000Z
+UID:2027-35@solbrief.ratko.biz
+DESCRIPTION:At 03:00 it becomes 02:00. Dates can change: https://solbrief.
+ ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Day off: All Saints
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+DTSTAMP:20270101T120000Z
+UID:2027-36@solbrief.ratko.biz
+DESCRIPTION:Dates can change: https://solbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Day off: Constitution Day
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+DTSTAMP:20270101T120000Z
+UID:2027-37@solbrief.ratko.biz
+DESCRIPTION:Dates can change: https://solbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Day off: Immaculate Conception
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+DTSTAMP:20270101T120000Z
+UID:2027-38@solbrief.ratko.biz
+DESCRIPTION:Dates can change: https://solbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Day off: Christmas Day
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+DTSTAMP:20270101T120000Z
+UID:2027-39@solbrief.ratko.biz
+DESCRIPTION:Dates can change: https://solbrief.ratko.biz/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
